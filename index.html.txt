@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【公式】ひかり行政書士事務所 | 東京のビザ申請・建設業許可・会社設立</title>
+    <meta name="description" content="東京のビザ申請、建設業許可、会社設立なら、実績多数のひかり行政書士事務所へ。最短即日対応・初回相談無料・土日祝も対応可能。難しい手続きはすべて丸投げいただけます。まずはLINEやメールでお気軽にご相談ください。">
+    <!-- Google Fonts (Noto Sans JP, Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome (Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#0F1E36',     /* 信頼を表現する深いネイビー */
+                            gold: '#C5A880',     /* 誠実さと高品質を表現するゴールド */
+                            goldLight: '#F5EFEB',/* 淡いゴールド系背景 */
+                            greenLINE: '#06C755',/* LINEブランドカラー */
+                            accent: '#E07A5F'    /* コンバージョンを促す暖色系アクセント */
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans JP', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* スムーズな遷移のためのカスタムスタイル */
+        .gold-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #C5A880 50%, #B38F4D 100%);
+        }
+        .navy-gradient {
+            background: linear-gradient(135deg, #0F1E36 0%, #1A365D 100%);
+        }
+        .btn-pulse {
+            animation: pulse-ring 2s infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 168, 128, 0.7); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 10px rgba(197, 168, 128, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 168, 128, 0); }
+        }
+        .btn-pulse-green {
+            animation: pulse-ring-green 2s infinite;
+        }
+        @keyframes pulse-ring-green {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(6, 199, 85, 0.7); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 10px rgba(6, 199, 85, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(6, 199, 85, 0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- ヘッダー（ナビゲーション） -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- ロゴ・事務所名 -->
+                <div class="flex-shrink-0 flex flex-col">
+                    <span class="text-xs font-semibold tracking-wider text-brand-gold">東京・関東対応 / 相談実績多数</span>
+                    <a href="#" class="flex items-center space-x-2">
+                        <span class="text-2xl font-bold tracking-tight text-brand-navy flex items-center">
+                            <i class="fa-solid fa-scale-balanced text-brand-gold mr-2"></i>
+                            ひかり<span class="text-brand-gold">行政書士</span>事務所
+                        </span>
+                    </a>
+                </div>
+
+                <!-- デスクトップ用メニュー -->
+                <nav class="hidden lg:flex space-x-6 text-sm font-medium text-slate-600">
+                    <a href="#problem" class="hover:text-brand-gold transition-colors">お悩み解決</a>
+                    <a href="#features" class="hover:text-brand-gold transition-colors">選ばれる理由</a>
+                    <a href="#services" class="hover:text-brand-gold transition-colors">サービス一覧</a>
+                    <a href="#pricing" class="hover:text-brand-gold transition-colors">料金表</a>
+                    <a href="#cases" class="hover:text-brand-gold transition-colors">解決事例</a>
+                    <a href="#faq" class="hover:text-brand-gold transition-colors">よくある質問</a>
+                </nav>
+
+                <!-- デスクトップ用ヘッダーCTA -->
+                <div class="hidden lg:flex items-center space-x-3">
+                    <div class="text-right">
+                        <p class="text-xs text-slate-500 font-medium">相談無料！まずはお電話</p>
+                        <p class="text-lg font-bold text-brand-navy"><i class="fa-solid fa-phone text-brand-gold mr-1"></i>03-1234-5678</p>
+                    </div>
+                    <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="bg-brand-greenLINE hover:bg-opacity-90 text-white font-bold py-2.5 px-4 rounded-lg flex items-center space-x-1 transition-all shadow-sm">
+                        <i class="fab fa-line text-lg"></i>
+                        <span>LINEで相談</span>
+                    </a>
+                    <a href="#contact" class="bg-brand-gold hover:bg-opacity-90 text-brand-navy font-bold py-2.5 px-4 rounded-lg transition-all shadow-sm">
+                        無料相談はこちら
+                    </a>
+                </div>
+
+                <!-- モバイルメニュー用ボタン -->
+                <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-md text-slate-500 hover:text-brand-navy hover:bg-slate-100 focus:outline-none" aria-label="メニューを開く">
+                    <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- モバイル用ナビゲーションメニュー -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-100 bg-white">
+            <div class="px-2 pt-2 pb-4 space-y-1">
+                <a href="#problem" class="block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-gold">お悩み解決</a>
+                <a href="#features" class="block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-gold">選ばれる理由</a>
+                <a href="#services" class="block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-gold">サービス一覧</a>
+                <a href="#pricing" class="block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-gold">料金表</a>
+                <a href="#cases" class="block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-gold">解決事例</a>
+                <a href="#faq" class="block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-gold">よくある質問</a>
+                
+                <div class="pt-4 border-t border-slate-100 space-y-2 px-3">
+                    <div class="flex items-center justify-between text-sm text-slate-500 mb-2">
+                        <span>受付：平日・土日祝 9:00〜21:00</span>
+                    </div>
+                    <a href="tel:0312345678" class="flex items-center justify-center space-x-2 w-full py-3 bg-slate-100 text-brand-navy font-bold rounded-lg hover:bg-slate-200 transition-colors">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>03-1234-5678 に発信</span>
+                    </a>
+                    <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center space-x-2 w-full py-3 bg-brand-greenLINE text-white font-bold rounded-lg hover:bg-opacity-90 transition-colors">
+                        <i class="fab fa-line text-xl"></i>
+                        <span>LINEでかんたん無料相談</span>
+                    </a>
+                    <a href="#contact" class="flex items-center justify-center space-x-2 w-full py-3 bg-brand-gold text-brand-navy font-bold rounded-lg hover:bg-opacity-90 transition-colors">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>メールで無料相談（24時間）</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ファーストビュー（ヒーローセクション） -->
+    <section class="relative bg-slate-900 text-white overflow-hidden py-12 lg:py-24">
+        <!-- 背景ビジュアル（高級感のあるネイビーに幾何学的装飾） -->
+        <div class="absolute inset-0 z-0 opacity-10">
+            <div class="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-brand-gold filter blur-3xl"></div>
+            <div class="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-blue-500 filter blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- テキストコンテンツエリア -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- 信頼シールドバッジ -->
+                    <div class="inline-flex items-center bg-slate-800/80 border border-slate-700 px-3 py-1.5 rounded-full text-xs font-semibold text-brand-gold tracking-wider">
+                        <i class="fa-solid fa-shield-halved mr-1.5 text-brand-gold"></i>
+                        【相談実績1,500件突破】国家資格者・行政書士が直接対応
+                    </div>
+                    
+                    <!-- メインキャッチコピー -->
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight sm:leading-none text-white">
+                        面倒な行政手続きは<br class="hidden sm:inline">
+                        <span class="text-brand-gold border-b-4 border-brand-gold pb-1 sm:pb-2 inline-block mt-2">すべて丸投げ</span>で完了！
+                    </h1>
+                    
+                    <!-- サブキャッチコピー -->
+                    <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
+                        ビザ申請・建設業許可・会社設立。法律の難しい要件確認、役所との複雑なやり取り、膨大な書類作成を【完全代行】。あなたは本業に集中するだけです。
+                    </p>
+
+                    <!-- 強みアピール（3大メリット） -->
+                    <div class="grid grid-cols-3 gap-3 pt-2">
+                        <div class="bg-white/5 border border-white/10 rounded-xl p-3 text-center">
+                            <p class="text-brand-gold text-lg sm:text-2xl font-bold"><i class="fa-regular fa-comment-dots mr-1"></i>0円</p>
+                            <p class="text-[10px] sm:text-xs text-slate-400 mt-1">初回相談は完全無料</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-xl p-3 text-center">
+                            <p class="text-brand-gold text-lg sm:text-2xl font-bold"><i class="fa-solid fa-bolt mr-1"></i>即日</p>
+                            <p class="text-[10px] sm:text-xs text-slate-400 mt-1">最短即日の迅速対応</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-xl p-3 text-center">
+                            <p class="text-brand-gold text-lg sm:text-2xl font-bold"><i class="fa-regular fa-calendar-check mr-1"></i>土日</p>
+                            <p class="text-[10px] sm:text-xs text-slate-400 mt-1">土日祝・夜間対応可</p>
+                        </div>
+                    </div>
+
+                    <!-- ファーストビューCTA -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="#contact" class="btn-pulse flex items-center justify-center space-x-2 bg-brand-gold hover:bg-opacity-95 text-brand-navy font-bold py-4 px-8 rounded-xl shadow-lg transition-all text-center text-base sm:text-lg">
+                            <i class="fa-regular fa-envelope text-xl"></i>
+                            <span>無料でプロに相談する</span>
+                        </a>
+                        <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="btn-pulse-green flex items-center justify-center space-x-2 bg-brand-greenLINE hover:bg-opacity-95 text-white font-bold py-4 px-6 rounded-xl shadow-lg transition-all text-center text-base">
+                            <i class="fab fa-line text-2xl"></i>
+                            <span>LINEでカンタン相談(24H)</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 実績・信頼感訴求イメージ（イラスト・証明） -->
+                <div class="lg:col-span-5 relative">
+                    <div class="bg-slate-800/50 border border-slate-700/50 rounded-2xl p-6 sm:p-8 backdrop-blur-md shadow-2xl space-y-6">
+                        <!-- 実績バッジ 3冠 -->
+                        <div class="text-center pb-4 border-b border-slate-700">
+                            <h2 class="text-brand-gold text-sm font-semibold tracking-widest uppercase mb-1">HIKARI OFFICE TRUST</h2>
+                            <p class="text-xl font-bold text-white">皆様に選ばれる3つの信頼</p>
+                        </div>
+
+                        <div class="space-y-4">
+                            <!-- 実績1 -->
+                            <div class="flex items-center space-x-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-brand-gold">
+                                    <i class="fa-solid fa-award text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-sm font-bold text-white">許可取得率 99.2%</h3>
+                                    <p class="text-xs text-slate-400">事前調査を徹底し不許可リスクを最小化</p>
+                                </div>
+                            </div>
+                            <!-- 実績2 -->
+                            <div class="flex items-center space-x-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-brand-gold">
+                                    <i class="fa-solid fa-folder-open text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-sm font-bold text-white">年間相談実績 450件以上</h3>
+                                    <p class="text-xs text-slate-400">ビザ申請・建設業許可の実績豊富</p>
+                                </div>
+                            </div>
+                            <!-- 実績3 -->
+                            <div class="flex items-center space-x-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-brand-gold">
+                                    <i class="fa-solid fa-user-tie text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-sm font-bold text-white">行政書士直属の専任体制</h3>
+                                    <p class="text-xs text-slate-400">事務員任せにせず、プロが1対1で伴走します</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 相談促進マイクロコピー -->
+                        <div class="bg-slate-900/80 rounded-xl p-3 text-center border border-slate-700/60">
+                            <p class="text-xs text-slate-300">
+                                <i class="fa-solid fa-circle-info text-brand-gold mr-1"></i>
+                                「要件を満たしているか？」の確認だけでも歓迎です！
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- お悩みチェックシート（PASONA: Problem / Affinity） -->
+    <section id="problem" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="text-center space-y-3 mb-12">
+                <span class="text-brand-gold font-bold tracking-widest text-sm uppercase">DO YOU HAVE THESE PROBLEMS?</span>
+                <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-brand-navy">
+                    こんなお悩み、抱えていませんか？
+                </h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto mt-4 rounded"></div>
+                <p class="text-slate-500 text-sm sm:text-base mt-2">
+                    当てはまるものをチェックしてみてください。当事務所がすべて解決に導きます。
+                </p>
+            </div>
+
+            <!-- チェックシートUI -->
+            <div class="bg-slate-50 border border-slate-200/60 rounded-2xl p-6 sm:p-10 shadow-sm space-y-4">
+                <div class="space-y-3">
+                    <!-- 項目1 -->
+                    <label class="flex items-start p-4 bg-white rounded-xl border border-slate-200 hover:border-brand-gold transition-colors cursor-pointer select-none">
+                        <input type="checkbox" class="w-5 h-5 text-brand-gold rounded border-slate-300 focus:ring-brand-gold mt-0.5 mr-4 checklist-item" checked>
+                        <div>
+                            <span class="font-semibold text-slate-800 text-sm sm:text-base">優秀な外国人を採用したいが、ビザの申請方法や要件が複雑すぎて進まない…</span>
+                            <p class="text-xs text-slate-500 mt-1">入管法は頻繁に改正され、必要書類も状況によって異なります。不許可時のリスクも大。</p>
+                        </div>
+                    </label>
+                    <!-- 項目2 -->
+                    <label class="flex items-start p-4 bg-white rounded-xl border border-slate-200 hover:border-brand-gold transition-colors cursor-pointer select-none">
+                        <input type="checkbox" class="w-5 h-5 text-brand-gold rounded border-slate-300 focus:ring-brand-gold mt-0.5 mr-4 checklist-item" checked>
+                        <div>
+                            <span class="font-semibold text-slate-800 text-sm sm:text-base">大型案件を受注するため建設業許可が必要だが、実務経験等の証明が難しく途方に暮れている…</span>
+                            <p class="text-xs text-slate-500 mt-1">数年前の契約書や通帳コピーなど、膨大な「証拠書類」を正しく揃えるのは極めて困難です。</p>
+                        </div>
+                    </label>
+                    <!-- 項目3 -->
+                    <label class="flex items-start p-4 bg-white rounded-xl border border-slate-200 hover:border-brand-gold transition-colors cursor-pointer select-none">
+                        <input type="checkbox" class="w-5 h-5 text-brand-gold rounded border-slate-300 focus:ring-brand-gold mt-0.5 mr-4 checklist-item">
+                        <div>
+                            <span class="font-semibold text-slate-800 text-sm sm:text-base">会社設立をしたいが、本業（事業準備）が忙しく、公証役場や役所に行く時間がない…</span>
+                            <p class="text-xs text-slate-500 mt-1">定款作成や認証、登記書類の準備など、不慣れな作業は想像以上に時間をロスします。</p>
+                        </div>
+                    </label>
+                    <!-- 項目4 -->
+                    <label class="flex items-start p-4 bg-white rounded-xl border border-slate-200 hover:border-brand-gold transition-colors cursor-pointer select-none">
+                        <input type="checkbox" class="w-5 h-5 text-brand-gold rounded border-slate-300 focus:ring-brand-gold mt-0.5 mr-4 checklist-item">
+                        <div>
+                            <span class="font-semibold text-slate-800 text-sm sm:text-base">士業（行政書士）に相談したことがなく、高圧的だったり、高額請求されたりしないか不安…</span>
+                            <p class="text-xs text-slate-500 mt-1">「親しみやすさ」を最重視。当事務所は明朗な事前見積もりを徹底しています。</p>
+                        </div>
+                    </label>
+                </div>
+
+                <!-- 動的アドバイス枠 (JSで変化) -->
+                <div id="checklist-result" class="bg-brand-goldLight rounded-xl p-4 border border-brand-gold/30 mt-6 text-center">
+                    <p class="text-brand-navy font-bold text-sm sm:text-base">
+                        <i class="fa-solid fa-lightbulb text-brand-gold mr-1.5"></i>
+                        当てはまる項目はありましたか？その悩み、すべて当事務所が代行いたします！
+                    </p>
+                </div>
+            </div>
+
+            <!-- 共感メッセージ (Affinity) -->
+            <div class="mt-8 text-center space-y-4 max-w-2xl mx-auto">
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    公的機関の手続きは、専門的な用語が多く、一度不許可になると再申請の難易度が何倍にも跳ね上がります。不慣れな書類作成で何十時間も消耗する前に、プロにすべて丸投げしてください。
+                </p>
+                <div class="bg-white inline-block">
+                    <p class="text-brand-navy font-extrabold text-base sm:text-lg">
+                        「最初からプロに任せておけばよかった」と言っていただける自信があります。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 選ばれる理由（Solution / Offer） -->
+    <section id="features" class="py-16 sm:py-24 bg-slate-50 border-t border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-3 mb-16">
+                <span class="text-brand-gold font-bold tracking-widest text-sm uppercase">WHY CHOOSE US</span>
+                <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-brand-navy">
+                    ひかり行政書士事務所が選ばれる5つの理由
+                </h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto mt-4 rounded"></div>
+                <p class="text-slate-500 text-sm sm:text-base">信頼と圧倒的な対応スピードで、経営者様のビジネスを加速させます。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- 理由1 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm relative overflow-hidden group hover:border-brand-gold hover:shadow-md transition-all">
+                    <div class="absolute top-0 right-0 w-16 h-16 bg-brand-goldLight flex items-center justify-center rounded-bl-3xl">
+                        <span class="text-brand-gold font-bold text-xl">01</span>
+                    </div>
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-brand-gold mb-6">
+                        <i class="fa-solid fa-handshake text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-3">【初回相談無料】何度でもじっくりご相談可能</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        「依頼するか決めていない」「要件の確認だけしたい」段階でも大歓迎。じっくり状況を伺い、最善の解決策をご提示します。相談だけで費用が発生することは一切ありません。
+                    </p>
+                </div>
+
+                <!-- 理由2 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm relative overflow-hidden group hover:border-brand-gold hover:shadow-md transition-all">
+                    <div class="absolute top-0 right-0 w-16 h-16 bg-brand-goldLight flex items-center justify-center rounded-bl-3xl">
+                        <span class="text-brand-gold font-bold text-xl">02</span>
+                    </div>
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-brand-gold mb-6">
+                        <i class="fa-solid fa-bolt text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-3">【最短即日対応】スピード重視で機会損失ゼロ</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        ビザの期限が迫っている、急いで建設業許可の申請を出したいなど、スピードが勝負を分ける場面もお任せください。緊急案件も優先対応し、最短当日で実務に着手可能です。
+                    </p>
+                </div>
+
+                <!-- 理由3 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm relative overflow-hidden group hover:border-brand-gold hover:shadow-md transition-all">
+                    <div class="absolute top-0 right-0 w-16 h-16 bg-brand-goldLight flex items-center justify-center rounded-bl-3xl">
+                        <span class="text-brand-gold font-bold text-xl">03</span>
+                    </div>
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-brand-gold mb-6">
+                        <i class="fab fa-line text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-3">【LINE相談対応】気軽にやり取り、書類共有も簡単</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        「メールは億劫、電話は時間が取れない」という方へ。LINEからいつでもチャットで相談できます。スマホで撮影した書類の写真をそのまま送れるため、確認も非常にスムーズです。
+                    </p>
+                </div>
+
+                <!-- 理由4 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm relative overflow-hidden group hover:border-brand-gold hover:shadow-md transition-all">
+                    <div class="absolute top-0 right-0 w-16 h-16 bg-brand-goldLight flex items-center justify-center rounded-bl-3xl">
+                        <span class="text-brand-gold font-bold text-xl">04</span>
+                    </div>
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-brand-gold mb-6">
+                        <i class="fa-solid fa-calendar-days text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-3">【土日祝も対応可能】平日多忙な経営者様も安心</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        平日は現場や商談で時間を取れない経営者様のために、土日祝日のご相談枠も設けております。事前にご予約いただければ、夜間21時までご面談・Web面談に対応します。
+                    </p>
+                </div>
+
+                <!-- 理由5 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm relative overflow-hidden group hover:border-brand-gold hover:shadow-md transition-all">
+                    <div class="absolute top-0 right-0 w-16 h-16 bg-brand-goldLight flex items-center justify-center rounded-bl-3xl">
+                        <span class="text-brand-gold font-bold text-xl">05</span>
+                    </div>
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-brand-gold mb-6">
+                        <i class="fa-solid fa-circle-check text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-3">【圧倒的実績】許可率99.2%の確かな実力</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        過去に他社で「要件を満たしていない」と断られた難解なケースでも、当事務所で別ルートから要件を立証し、許可取得に至った実績が多数あります。諦める前に一度ご相談ください。
+                    </p>
+                </div>
+
+                <!-- 案内枠（3つの解決ステップ） -->
+                <div class="bg-gradient-to-br from-brand-navy to-slate-800 rounded-2xl p-8 border border-slate-700 shadow-sm text-white flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-brand-gold mb-2">難しい手続きはすべて丸投げ！</h3>
+                        <p class="text-slate-300 text-xs leading-relaxed mb-4">
+                            役所との事前打ち合わせ、各種行政機関での書類収集、申請手続き自体もすべて私たちが代行いたします。
+                        </p>
+                        <div class="space-y-2 text-xs">
+                            <div class="flex items-center space-x-2"><i class="fa-solid fa-circle-play text-brand-gold"></i><span>1. 無料相談で要件を確認</span></div>
+                            <div class="flex items-center space-x-2"><i class="fa-solid fa-circle-play text-brand-gold"></i><span>2. 必要書類の案内と代理取得</span></div>
+                            <div class="flex items-center space-x-2"><i class="fa-solid fa-circle-play text-brand-gold"></i><span>3. 行政書士が申請を代行・完了</span></div>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <a href="#contact" class="block text-center bg-brand-gold hover:bg-opacity-95 text-brand-navy font-bold py-2 px-4 rounded-lg text-sm transition-all">
+                            かんたん30秒無料相談はこちら
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- サービス一覧 -->
+    <section id="services" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-3 mb-16">
+                <span class="text-brand-gold font-bold tracking-widest text-sm uppercase">SERVICE OVERVIEW</span>
+                <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-brand-navy">
+                    お任せいただける3つの主要サービス
+                </h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto mt-4 rounded"></div>
+                <p class="text-slate-500 text-sm sm:text-base">経営者様のお悩みやご状況に合わせて、専門特化したサポートを提供します。</p>
+            </div>
+
+            <!-- サービス詳細カード3種 -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- サービス1：ビザ申請 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/60 overflow-hidden shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="bg-brand-navy text-white p-6 relative">
+                            <span class="absolute top-6 right-6 text-brand-gold text-2xl font-black">VISA</span>
+                            <h3 class="text-xl font-bold mb-2">外国人ビザ（在留資格）申請</h3>
+                            <p class="text-xs text-slate-300">「外国人採用、国際結婚の手続きを安心・スムーズに」</p>
+                        </div>
+                        <div class="p-6 sm:p-8 space-y-4">
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                「優秀な外国人をエンジニアとして雇用したい」「海外の子会社から社員を呼び寄せたい」など、各種就労ビザや身分系ビザの申請をフルサポート。複雑な入管法に対応します。
+                            </p>
+                            
+                            <h4 class="font-bold text-brand-navy text-xs tracking-wider uppercase border-l-2 border-brand-gold pl-2">主な取扱ビザ</h4>
+                            <ul class="grid grid-cols-2 gap-2 text-xs font-semibold text-slate-700">
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>技術・人文知識・国際業務</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>特定技能 1号/2号</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>経営・管理（起業）</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>配偶者ビザ（国際結婚）</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>企業内転勤・その他</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>永住許可申請</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 border-t border-slate-200/60 bg-slate-100/50 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-slate-500">サポート料金</p>
+                            <p class="text-base font-bold text-brand-navy">¥100,000<span class="text-xs text-slate-500">（税込 ¥110,000〜）</span></p>
+                        </div>
+                        <a href="#contact" class="bg-brand-navy hover:bg-slate-800 text-white font-bold py-2 px-4 rounded-lg text-xs transition-colors">
+                            詳細を聞く
+                        </a>
+                    </div>
+                </div>
+
+                <!-- サービス2：建設業許可 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/60 overflow-hidden shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="bg-brand-navy text-white p-6 relative">
+                            <span class="absolute top-6 right-6 text-brand-gold text-2xl font-black">CONSTRUCT</span>
+                            <h3 class="text-xl font-bold mb-2">建設業許可 新規取得・更新</h3>
+                            <p class="text-xs text-slate-300">「500万円以上の受注に必要な許可取得を最短で」</p>
+                        </div>
+                        <div class="p-6 sm:p-8 space-y-4">
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                「急ぎで許可を取るよう元請けから迫られている」「実務経験の確認書類が不足していて諦めかけている」という会社様も安心。役所の厳しい審査基準をクリアする論理的な書類作成を行います。
+                            </p>
+                            
+                            <h4 class="font-bold text-brand-navy text-xs tracking-wider uppercase border-l-2 border-brand-gold pl-2">主なサポートメニュー</h4>
+                            <ul class="grid grid-cols-2 gap-2 text-xs font-semibold text-slate-700">
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>一般・特定建設業（知事/大臣）</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>業種追加・経営事項審査</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>許可の更新手続き（5年ごと）</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>毎年の決算変更届</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>専任技術者・経管の確認代行</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>その他各種許認可（宅建業など）</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 border-t border-slate-200/60 bg-slate-100/50 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-slate-500">サポート料金</p>
+                            <p class="text-base font-bold text-brand-navy">¥120,000<span class="text-xs text-slate-500">（税込 ¥132,000〜）</span></p>
+                        </div>
+                        <a href="#contact" class="bg-brand-navy hover:bg-slate-800 text-white font-bold py-2 px-4 rounded-lg text-xs transition-colors">
+                            詳細を聞く
+                        </a>
+                    </div>
+                </div>
+
+                <!-- サービス3：会社設立 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/60 overflow-hidden shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="bg-brand-navy text-white p-6 relative">
+                            <span class="absolute top-6 right-6 text-brand-gold text-2xl font-black">STARTUP</span>
+                            <h3 class="text-xl font-bold mb-2">株式会社・合同会社設立 代行</h3>
+                            <p class="text-xs text-slate-300">「定款の作成から電子認証、登記準備まで」</p>
+                        </div>
+                        <div class="p-6 sm:p-8 space-y-4">
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                電子定款作成に対応しており、公証役場に支払う印紙代4万円が「完全実質0円」になります。余計なコストを削減し、スピーディーかつ確実に会社を設立してビジネスのスタートを支援します。
+                            </p>
+                            
+                            <h4 class="font-bold text-brand-navy text-xs tracking-wider uppercase border-l-2 border-brand-gold pl-2">主なサポートメニュー</h4>
+                            <ul class="grid grid-cols-2 gap-2 text-xs font-semibold text-slate-700">
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>電子定款作成・認証手続き</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>登記申請サポート（司法書士と連携）</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>銀行口座開設のアドバイス</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>許認可（ビザ等）との連動設計</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>定款印紙代（4万円）が不要</li>
+                                <li><i class="fa-regular fa-circle-check text-brand-gold mr-1"></i>融資相談・創業補助金アドバイス</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 border-t border-slate-200/60 bg-slate-100/50 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-slate-500">サポート料金</p>
+                            <p class="text-base font-bold text-brand-navy">¥60,000<span class="text-xs text-slate-500">（税込 ¥66,000〜）</span></p>
+                        </div>
+                        <a href="#contact" class="bg-brand-navy hover:bg-slate-800 text-white font-bold py-2 px-4 rounded-lg text-xs transition-colors">
+                            詳細を聞く
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 料金シミュレーター＆料金表 -->
+    <section id="pricing" class="py-16 sm:py-24 bg-slate-50 border-t border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-3 mb-16">
+                <span class="text-brand-gold font-bold tracking-widest text-sm uppercase">PRICING SIMULATOR</span>
+                <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-brand-navy">
+                    明朗会計！簡単見積もりシミュレーター
+                </h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto mt-4 rounded"></div>
+                <p class="text-slate-500 text-sm sm:text-base">サービスと条件を選ぶだけで、簡単におおよその見積もりが計算されます。</p>
+            </div>
+
+            <!-- シミュレーターUI -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-16">
+                
+                <!-- 入力コントロール (左側) -->
+                <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/60 shadow-sm space-y-6">
+                    <div>
+                        <label class="block text-sm font-bold text-slate-800 mb-3">1. ご希望のサービスを選択</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <label class="flex items-center justify-center p-3 border-2 border-slate-200 rounded-xl cursor-pointer hover:border-brand-gold transition-all select-none">
+                                <input type="radio" name="sim-service" value="visa" class="sr-only sim-service-radio" checked>
+                                <span class="font-bold text-sm text-slate-700">外国人ビザ申請</span>
+                            </label>
+                            <label class="flex items-center justify-center p-3 border-2 border-slate-200 rounded-xl cursor-pointer hover:border-brand-gold transition-all select-none">
+                                <input type="radio" name="sim-service" value="construct" class="sr-only sim-service-radio">
+                                <span class="font-bold text-sm text-slate-700">建設業許可</span>
+                            </label>
+                            <label class="flex items-center justify-center p-3 border-2 border-slate-200 rounded-xl cursor-pointer hover:border-brand-gold transition-all select-none">
+                                <input type="radio" name="sim-service" value="startup" class="sr-only sim-service-radio">
+                                <span class="font-bold text-sm text-slate-700">会社設立代行</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- オプションセクション (JSで動的に変化) -->
+                    <div id="sim-options-container">
+                        <!-- 初期状態: ビザ申請オプション -->
+                        <div id="options-visa" class="sim-options-group space-y-3">
+                            <label class="block text-sm font-bold text-slate-800 mb-3">2. 申請内容・状況を選択（複数可）</label>
+                            <div class="space-y-2">
+                                <label class="flex items-center p-3 bg-slate-50 hover:bg-slate-100 rounded-xl cursor-pointer select-none border border-slate-200">
+                                    <input type="checkbox" value="20000" class="w-5 h-5 text-brand-gold rounded border-slate-300 sim-option-cb" checked>
+                                    <span class="text-xs sm:text-sm text-slate-700 ml-3">難解な書類（理由書など）の作成を希望 (+¥22,000)</span>
+                                </label>
+                                <label class="flex items-center p-3 bg-slate-50 hover:bg-slate-100 rounded-xl cursor-pointer select-none border border-slate-200">
+                                    <input type="checkbox" value="30000" class="w-5 h-5 text-brand-gold rounded border-slate-300 sim-option-cb">
+                                    <span class="text-xs sm:text-sm text-slate-700 ml-3">過去に不許可になった案件の再申請 (+¥33,000)</span>
+                                </label>
+                                <label class="flex items-center p-3 bg-slate-50 hover:bg-slate-100 rounded-xl cursor-pointer select-none border border-slate-200">
+                                    <input type="checkbox" value="15000" class="w-5 h-5 text-brand-gold rounded border-slate-300 sim-option-cb">
+                                    <span class="text-xs sm:text-sm text-slate-700 ml-3">2名以上まとめて同時申請（1名追加ごと） (+¥16,500)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 建設業許可オプション (初期非表示) -->
+                        <div id="options-construct" class="sim-options-group space-y-3 hidden">
+                            <label class="block text-sm font-bold text-slate-800 mb-3">2. 申請内容・状況を選択（複数可）</label>
+                            <div class="space-y-2">
+                                <label class="flex items-center p-3 bg-slate-50 hover:bg-slate-100 rounded-xl cursor-pointer select-none border border-slate-200">
+                                    <input type="checkbox" value="30000" class="w-5 h-5 text-brand-gold rounded border-slate-300 sim-option-cb">
+                                    <span class="text-xs sm:text-sm text-slate-700 ml-3">知事許可ではなく【大臣許可】を申請希望 (+¥33,000)</span>
+                                </label>
+                                <label class="flex items-center p-3 bg-slate-50 hover:bg-slate-100 rounded-xl cursor-pointer select-none border border-slate-200">
+                                    <input type="checkbox" value="20000" class="w-5 h-5 text-brand-gold rounded border-slate-300 sim-option-cb">
+                                    <span class="text-xs sm:text-sm text-slate-700 ml-3">専任技術者や管理責任者の証明書類の代理取得 (+¥22,000)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 会社設立オプション (初期非表示) -->
+                        <div id="options-startup" class="sim-options-group space-y-3 hidden">
+                            <label class="block text-sm font-bold text-slate-800 mb-3">2. 申請内容・状況を選択（複数可）</label>
+                            <div class="space-y-2">
+                                <label class="flex items-center p-3 bg-slate-50 hover:bg-slate-100 rounded-xl cursor-pointer select-none border border-slate-200">
+                                    <input type="checkbox" value="20000" class="w-5 h-5 text-brand-gold rounded border-slate-300 sim-option-cb">
+                                    <span class="text-xs sm:text-sm text-slate-700 ml-3">合同会社ではなく【株式会社】を設立する (+¥22,000)</span>
+                                </label>
+                                <label class="flex items-center p-3 bg-slate-50 hover:bg-slate-100 rounded-xl cursor-pointer select-none border border-slate-200">
+                                    <input type="checkbox" value="15000" class="w-5 h-5 text-brand-gold rounded border-slate-300 sim-option-cb">
+                                    <span class="text-xs sm:text-sm text-slate-700 ml-3">設立後の許認可手続きもセットで依頼 (+¥16,500)</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 計算結果表示 (右側) -->
+                <div class="lg:col-span-5 bg-brand-navy text-white p-8 rounded-2xl border border-slate-800 shadow-xl space-y-6">
+                    <div class="text-center">
+                        <span class="text-brand-gold text-xs font-bold tracking-widest uppercase">ESTIMATED COST</span>
+                        <h3 class="text-lg font-bold mt-1">おおよそのお見積り額</h3>
+                    </div>
+
+                    <div class="text-center py-6 border-t border-b border-slate-800">
+                        <!-- 金額 -->
+                        <p class="text-4xl sm:text-5xl font-black text-brand-gold" id="sim-result-price">¥120,000</p>
+                        <p class="text-xs text-slate-400 mt-2" id="sim-result-price-tax">(税込 ¥132,000〜)</p>
+                    </div>
+
+                    <div class="space-y-3 text-xs sm:text-sm text-slate-300">
+                        <p class="font-bold text-white"><i class="fa-solid fa-circle-check text-brand-gold mr-1.5"></i>料金に含まれる内容：</p>
+                        <ul class="space-y-1 pl-4 list-disc">
+                            <li>事前の綿密な個別ヒアリング・要件チェック</li>
+                            <li>関係省庁（法務局・入管・土木事務所等）との事前調整</li>
+                            <li>全ての申請書類の作成・確認</li>
+                            <li>電子定款またはオンライン申請システムの利用手数料</li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4">
+                        <a href="#contact" class="block w-full text-center bg-brand-gold hover:bg-opacity-95 text-brand-navy font-bold py-3.5 px-6 rounded-xl transition-all shadow-md">
+                            このお見積りで無料相談する
+                        </a>
+                        <p class="text-[10px] text-slate-400 text-center mt-2">
+                            ※上記価格は目安です。正式なお見積もりは初回相談時にご提示いたします。
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- 主要料金プランのリスト -->
+            <div class="bg-white rounded-2xl border border-slate-200/60 shadow-sm overflow-hidden">
+                <div class="p-6 bg-brand-navy text-white flex items-center justify-between">
+                    <h3 class="text-lg font-bold"><i class="fa-solid fa-list-check text-brand-gold mr-2"></i>基本料金一覧（一部抜粋）</h3>
+                    <span class="text-xs text-slate-300">※すべて事前見積もりをお出しします。</span>
+                </div>
+                <div class="divide-y divide-slate-100 text-sm">
+                    <div class="p-4 sm:p-6 grid grid-cols-1 sm:grid-cols-4 gap-4 items-center">
+                        <div class="font-bold text-slate-800 sm:col-span-1">就労ビザ新規申請</div>
+                        <div class="text-slate-600 sm:col-span-2">新卒・転職での就労ビザ変更手続き。理由書作成や雇用会社側の資料作成代行も全て込み。</div>
+                        <div class="text-right font-bold text-brand-navy sm:col-span-1">¥100,000〜 <span class="text-xs text-slate-500">(税込 ¥110,000〜)</span></div>
+                    </div>
+                    <div class="p-4 sm:p-6 grid grid-cols-1 sm:grid-cols-4 gap-4 items-center">
+                        <div class="font-bold text-slate-800 sm:col-span-1">建設業許可（知事・新規）</div>
+                        <div class="text-slate-600 sm:col-span-2">法人・個人事業主の新規取得手続き。各種証明資料の代理取得を含む、完全丸投げプランです。</div>
+                        <div class="text-right font-bold text-brand-navy sm:col-span-1">¥120,000〜 <span class="text-xs text-slate-500">(税込 ¥132,000〜)</span></div>
+                    </div>
+                    <div class="p-4 sm:p-6 grid grid-cols-1 sm:grid-cols-4 gap-4 items-center">
+                        <div class="font-bold text-slate-800 sm:col-span-1">株式会社設立代行</div>
+                        <div class="text-slate-600 sm:col-span-2">電子定款の作成により印紙代が無料。公証役場での代行手続きから登記用資料準備までサポート。</div>
+                        <div class="text-right font-bold text-brand-navy sm:col-span-1">¥60,000〜 <span class="text-xs text-slate-500">(税込 ¥66,000〜)</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 解決事例＆お客様の声（フィルタ機能付き） -->
+    <section id="cases" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-3 mb-16">
+                <span class="text-brand-gold font-bold tracking-widest text-sm uppercase">SUCCESS STORIES</span>
+                <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-brand-navy">
+                    多くの中小企業様が手続きを解決しています！
+                </h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto mt-4 rounded"></div>
+                <p class="text-slate-500 text-sm sm:text-base">サービスごとに解決実績をご覧いただけます。事例をクリックしてください。</p>
+            </div>
+
+            <!-- 実績カテゴリー切替タブ -->
+            <div class="flex justify-center space-x-2 sm:space-x-4 mb-10 overflow-x-auto pb-2">
+                <button class="case-filter-btn px-4 py-2 sm:px-6 sm:py-2.5 rounded-full border-2 border-brand-gold bg-brand-navy text-white font-bold text-xs sm:text-sm whitespace-nowrap" data-filter="all">
+                    すべて表示
+                </button>
+                <button class="case-filter-btn px-4 py-2 sm:px-6 sm:py-2.5 rounded-full border-2 border-slate-200 bg-white text-slate-700 font-bold text-xs sm:text-sm whitespace-nowrap" data-filter="visa">
+                    外国人ビザ申請
+                </button>
+                <button class="case-filter-btn px-4 py-2 sm:px-6 sm:py-2.5 rounded-full border-2 border-slate-200 bg-white text-slate-700 font-bold text-xs sm:text-sm whitespace-nowrap" data-filter="construct">
+                    建設業許可
+                </button>
+                <button class="case-filter-btn px-4 py-2 sm:px-6 sm:py-2.5 rounded-full border-2 border-slate-200 bg-white text-slate-700 font-bold text-xs sm:text-sm whitespace-nowrap" data-filter="startup">
+                    会社設立
+                </button>
+            </div>
+
+            <!-- 事例＆お客様の声グリッド -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="cases-grid">
+                
+                <!-- 事例1 (ビザ) -->
+                <div class="case-card bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden shadow-sm flex flex-col justify-between" data-category="visa">
+                    <div class="p-6 sm:p-8 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-amber-100 text-brand-gold text-xs font-bold py-1 px-3 rounded-full">ビザ申請（IT・開発）</span>
+                            <span class="text-xs text-slate-400">港区 / IT企業経営者（30代）</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-brand-navy leading-snug">「他所で書類不足のため不可能と言われたビザを2週間で取得！」</h4>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                            海外から優秀なシステム開発エンジニアを採用しようとしましたが、実務経験を証明する書類が不十分で、他事務所では「不許可リスクが高いため受けられない」と言われました。ひかり事務所様は代替となる実績証明書類を徹底的に分析して作成してくださり、無事に許可を取得することができました！
+                        </p>
+                    </div>
+                    <!-- お客様の評価 -->
+                    <div class="p-6 bg-slate-100/60 border-t border-slate-100 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-slate-300 flex items-center justify-center text-slate-600"><i class="fa-solid fa-user-tie"></i></div>
+                        <div>
+                            <p class="text-xs font-bold text-slate-800">株式会社TechAsia 代表取締役様</p>
+                            <p class="text-[10px] text-slate-400">評価：★★★★★ 5.0 (丸投げで大助かりでした)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 事例2 (建設業) -->
+                <div class="case-card bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden shadow-sm flex flex-col justify-between" data-category="construct">
+                    <div class="p-6 sm:p-8 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-amber-100 text-brand-gold text-xs font-bold py-1 px-3 rounded-full">建設業許可（内装工事）</span>
+                            <span class="text-xs text-slate-400">足立区 / 内装工事業（40代）</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-brand-navy leading-snug">「元請けからの急な許可要求にスピード対応。無事工期に間に合いました」</h4>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                            新規の大型案件が急遽決定し、「1ヶ月以内に建設業許可の証本を提示してほしい」と元請けから通達されました。慌てて相談したところ、土日にもかかわらず直ちに要件審査を行い、翌日には役所へ確認に走ってくれました。迅速な手続きのおかげで無事期限内に取得し、大きなビジネスチャンスを逃さずに済みました。
+                        </p>
+                    </div>
+                    <!-- お客様の評価 -->
+                    <div class="p-6 bg-slate-100/60 border-t border-slate-100 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-slate-300 flex items-center justify-center text-slate-600"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <p class="text-xs font-bold text-slate-800">新和建設工業 代表様</p>
+                            <p class="text-[10px] text-slate-400">評価：★★★★★ 5.0 (プロの迅速さに感動しました)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 事例3 (会社設立) -->
+                <div class="case-card bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden shadow-sm flex flex-col justify-between" data-category="startup">
+                    <div class="p-6 sm:p-8 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-amber-100 text-brand-gold text-xs font-bold py-1 px-3 rounded-full">会社設立（合同会社）</span>
+                            <span class="text-xs text-slate-400">新宿区 / 飲食・コンサル（50代）</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-brand-navy leading-snug">「印紙代4万円が浮いて、難しい定款の内容も完璧に作成できました！」</h4>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                            個人事業主からの法人化（法人成り）で利用しました。定款を電子作成してくれるおかげで、公証役場に払う印紙代の4万円が浮いただけでなく、今後の複数サービス事業展開を見据えた目的事項のアドバイスも丁寧に受けられました。司法書士さんとのスムーズな連携登記まで、何から何まで親切でした。
+                        </p>
+                    </div>
+                    <!-- お客様の評価 -->
+                    <div class="p-6 bg-slate-100/60 border-t border-slate-100 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-slate-300 flex items-center justify-center text-slate-600"><i class="fa-solid fa-user-tie"></i></div>
+                        <div>
+                            <p class="text-xs font-bold text-slate-800">合同会社エバーフォレスト 代表様</p>
+                            <p class="text-[10px] text-slate-400">評価：★★★★★ 5.0 (非常にスムーズで信頼できます)</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 代表挨拶（信頼性の醸成） -->
+    <section class="py-16 sm:py-24 bg-slate-50 border-t border-b border-slate-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+                
+                <!-- 代表写真エリア -->
+                <div class="md:col-span-4 space-y-4 text-center md:text-left">
+                    <div class="relative inline-block md:block">
+                        <img src="https://placehold.co/400x500/0a192f/c5a880?text=Representative" alt="行政書士 代表 鈴木 啓介" class="rounded-2xl shadow-md border-4 border-white w-full max-w-[280px] md:max-w-full mx-auto" onerror="this.onerror=null; this.src='https://placehold.co/400x500/1e293b/ffffff?text=Gyoseishoshi';">
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold text-brand-gold tracking-widest">ひかり行政書士事務所 代表</p>
+                        <h3 class="text-xl font-bold text-brand-navy mt-1">鈴木 啓介 <span class="text-xs font-medium text-slate-500">(Keisuke Suzuki)</span></h3>
+                        <p class="text-xs text-slate-500 mt-1">東京都行政書士会所属 登録番号 第1234567号</p>
+                    </div>
+                </div>
+
+                <!-- メッセージエリア -->
+                <div class="md:col-span-8 space-y-5">
+                    <span class="text-brand-gold font-bold tracking-widest text-xs uppercase block">GREETINGS</span>
+                    <h2 class="text-xl sm:text-2xl font-bold text-brand-navy leading-tight">
+                        「士業はもっと親しみやすくていい」<br>
+                        経営者の皆様の最も身近なパートナーとして伴走します。
+                    </h2>
+                    
+                    <div class="w-12 h-1 bg-brand-gold rounded"></div>
+                    
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        はじめまして、行政書士の鈴木啓介と申します。
+                    </p>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        公的機関の書類や手続きは、いまだにアナログで難解なものが多く存在します。多くの経営者様が、こうした「手続き」に多大な時間を奪われ、最も重要な本業への集中を削がれているのを目の当たりにしてきました。
+                    </p>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        「士業に相談するなんて敷居が高い…」そう思われる必要はまったくありません。私たちの仕事は、単に書類を作るだけでなく、お客様の不安や疑問に優しく寄り添い、一番の解決ルートを「一緒に」作ることです。
+                    </p>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        まずは「何がわからないのか、わからない」という状態でも大歓迎です。どんな些細なことでも、まずはお気軽にご相談をお寄せください。
+                    </p>
+
+                    <!-- 代表経歴・資格一覧 -->
+                    <div class="bg-white rounded-xl p-4 border border-slate-200/60 grid grid-cols-2 gap-4 text-xs">
+                        <div>
+                            <p class="font-bold text-brand-navy mb-1"><i class="fa-solid fa-graduation-cap text-brand-gold mr-1"></i>経歴・略歴</p>
+                            <p class="text-slate-500">都内大手士業法人で実務を6年経験。年間150件以上の許認可案件に携わった後、2018年独立開業。誠実さと機動力の高さに定評がある。</p>
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-navy mb-1"><i class="fa-solid fa-certificate text-brand-gold mr-1"></i>所属・保有資格</p>
+                            <ul class="text-slate-500 space-y-0.5">
+                                <li>・東京都行政書士会 所属</li>
+                                <li>・申請取次行政書士 (入管局届出済)</li>
+                                <li>・宅地建物取引士 (有資格者)</li>
+                                <li>・2級ファイナンシャルプランナー</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- よくある質問 (FAQ: アコーディオン) -->
+    <section id="faq" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="text-center space-y-3 mb-16">
+                <span class="text-brand-gold font-bold tracking-widest text-sm uppercase">FREQUENTLY ASKED QUESTIONS</span>
+                <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-brand-navy font-black">
+                    よくあるご質問
+                </h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto mt-4 rounded"></div>
+                <p class="text-slate-500 text-sm sm:text-base">お問い合わせ前に多くいただく質問にお答えしています。</p>
+            </div>
+
+            <!-- アコーディオンFAQリスト -->
+            <div class="space-y-4">
+                
+                <!-- FAQ 1 -->
+                <div class="border border-slate-200/60 rounded-2xl overflow-hidden transition-colors duration-200" id="faq-item-1">
+                    <button class="w-full flex items-center justify-between p-5 bg-slate-50 hover:bg-slate-100/50 text-left transition-colors font-semibold text-brand-navy text-sm sm:text-base focus:outline-none faq-trigger">
+                        <span class="flex items-start">
+                            <span class="text-brand-gold font-extrabold mr-3 text-lg">Q.</span>
+                            まだ具体的に依頼するか決まっておらず、相談だけですが費用はかかりますか？
+                        </span>
+                        <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out faq-content bg-white">
+                        <div class="p-5 border-t border-slate-200/60 text-slate-600 text-xs sm:text-sm leading-relaxed flex">
+                            <span class="text-brand-navy font-bold mr-3 text-lg">A.</span>
+                            <div>
+                                <p class="font-bold text-slate-800 mb-1">費用は一切いただきません。完全無料ですのでご安心ください。</p>
+                                <p>「要件を満たしているかだけ確認してほしい」「自分でできそうか判断したい」といった段階でのご相談も大歓迎です。強引な営業や売込みも一切行いませんので、お気軽にお問い合わせください。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="border border-slate-200/60 rounded-2xl overflow-hidden transition-colors duration-200" id="faq-item-2">
+                    <button class="w-full flex items-center justify-between p-5 bg-slate-50 hover:bg-slate-100/50 text-left transition-colors font-semibold text-brand-navy text-sm sm:text-base focus:outline-none faq-trigger">
+                        <span class="flex items-start">
+                            <span class="text-brand-gold font-extrabold mr-3 text-lg">Q.</span>
+                            平日の昼間は動けません。土日祝日や平日の夜間でも面談できますか？
+                        </span>
+                        <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out faq-content bg-white">
+                        <div class="p-5 border-t border-slate-200/60 text-slate-600 text-xs sm:text-sm leading-relaxed flex">
+                            <span class="text-brand-navy font-bold mr-3 text-lg">A.</span>
+                            <div>
+                                <p class="font-bold text-slate-800 mb-1">はい、完全に対応可能です。事前にご予約いただければスムーズです。</p>
+                                <p>夜間21時までご面談に対応しております。また、対面でのご相談だけでなく、ZoomやGoogle Meet、LINEビデオ通話を利用した「オンライン相談」も導入していますので、会社や自宅にいながらお手軽にご相談いただけます。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="border border-slate-200/60 rounded-2xl overflow-hidden transition-colors duration-200" id="faq-item-3">
+                    <button class="w-full flex items-center justify-between p-5 bg-slate-50 hover:bg-slate-100/50 text-left transition-colors font-semibold text-brand-navy text-sm sm:text-base focus:outline-none faq-trigger">
+                        <span class="flex items-start">
+                            <span class="text-brand-gold font-extrabold mr-3 text-lg">Q.</span>
+                            「すべて丸投げ」とありますが、本当にこちらは何もしなくて良いのですか？
+                        </span>
+                        <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out faq-content bg-white">
+                        <div class="p-5 border-t border-slate-200/60 text-slate-600 text-xs sm:text-sm leading-relaxed flex">
+                            <span class="text-brand-navy font-bold mr-3 text-lg">A.</span>
+                            <div>
+                                <p class="font-bold text-slate-800 mb-1">お客様にしか取得できない限定された書類（印鑑証明等）のご用意と、最後の署名捺印以外はすべて当事務所で代行可能です。</p>
+                                <p>役所に提出する申請書類の作成はもちろん、住民票や納税証明書、公的各種登録証明など、代理で委任状をもって取得できる資料については私たちがすべて集めますので、実質最小限の手間で進みます。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="border border-slate-200/60 rounded-2xl overflow-hidden transition-colors duration-200" id="faq-item-4">
+                    <button class="w-full flex items-center justify-between p-5 bg-slate-50 hover:bg-slate-100/50 text-left transition-colors font-semibold text-brand-navy text-sm sm:text-base focus:outline-none faq-trigger">
+                        <span class="flex items-start">
+                            <span class="text-brand-gold font-extrabold mr-3 text-lg">Q.</span>
+                            もし万が一、申請したのに不許可になってしまった場合はどうなりますか？
+                        </span>
+                        <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out faq-content bg-white">
+                        <div class="p-5 border-t border-slate-200/60 text-slate-600 text-xs sm:text-sm leading-relaxed flex">
+                            <span class="text-brand-navy font-bold mr-3 text-lg">A.</span>
+                            <div>
+                                <p class="font-bold text-slate-800 mb-1">万一の不許可時には、追加費用なしで再申請まで徹底して行います。</p>
+                                <p>当事務所では事前に徹底した要件確認を行うため、不許可になるケースは極めてまれです。しかし万が一、申請が不交付や不許可になった場合、不許可理由を入管局や役所に同行し詳細を究明の上、追加の着手金ゼロで再申請を行い、許可まで粘り強く追求します。（※お客様の嘘や犯罪歴、虚偽記載が後から判明した場合を除きます）</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LINE & お問い合わせ誘導（PASONA: Narrowing & Action） -->
+    <section class="py-16 sm:py-24 bg-gradient-to-br from-slate-900 via-brand-navy to-slate-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 right-10 w-80 h-80 rounded-full bg-brand-gold filter blur-3xl"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
+            <div class="bg-slate-800/60 border border-slate-700/80 rounded-3xl p-8 sm:p-12 shadow-2xl text-center space-y-8">
+                
+                <span class="text-brand-gold font-bold tracking-widest text-xs sm:text-sm uppercase bg-brand-navy px-4 py-1.5 rounded-full inline-block">
+                    PROMOTION & LIMITED
+                </span>
+                
+                <h2 class="text-2xl sm:text-3xl font-black leading-tight text-white">
+                    手続きの不安や疑問を、<br class="sm:hidden">
+                    今すぐスッキリ解消しませんか？
+                </h2>
+                
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
+                    現在、大変多くのご相談をいただいており、プロの直接担当品質を保つため、<span class="text-brand-gold font-bold underline">「今月のご相談は残り5社様」</span>とさせていただいております。お早めにご連絡ください。
+                </p>
+
+                <!-- 2大コンバージョンルート -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto pt-4">
+                    <!-- LINEで気軽に相談 -->
+                    <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="btn-pulse-green flex flex-col justify-center items-center bg-brand-greenLINE hover:bg-opacity-95 text-white p-5 rounded-2xl shadow-xl transition-all">
+                        <span class="text-[10px] uppercase font-bold tracking-widest opacity-90 mb-1">いつでもチャットで気軽に</span>
+                        <div class="flex items-center space-x-2">
+                            <i class="fab fa-line text-3xl"></i>
+                            <span class="text-lg font-black">LINEで無料相談</span>
+                        </div>
+                    </a>
+                    <!-- メールフォームへ進む -->
+                    <a href="#contact" class="btn-pulse flex flex-col justify-center items-center bg-brand-gold hover:bg-opacity-95 text-brand-navy p-5 rounded-2xl shadow-xl transition-all">
+                        <span class="text-[10px] uppercase font-bold tracking-widest text-brand-navy/80 mb-1">24時間受付中の簡単フォーム</span>
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-regular fa-envelope text-2xl"></i>
+                            <span class="text-lg font-black">メールで無料相談</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center space-y-2 sm:space-y-0 sm:space-x-8 text-xs text-slate-400 pt-2 border-t border-slate-700/60 max-w-xl mx-auto">
+                    <span><i class="fa-solid fa-lock text-brand-gold mr-1"></i>ご相談内容は完全秘密厳守します</span>
+                    <span><i class="fa-solid fa-ban text-brand-gold mr-1"></i>強引な勧誘などは一切ございません</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- メール問い合わせフォーム -->
+    <section id="contact" class="py-16 sm:py-24 bg-white border-b border-slate-100">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <div class="text-center space-y-3 mb-12">
+                <span class="text-brand-gold font-bold tracking-widest text-sm uppercase">CONTACT FORM</span>
+                <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-brand-navy">
+                    無料相談メールフォーム
+                </h2>
+                <p class="text-slate-500 text-xs sm:text-sm mt-2">
+                    必要事項をご入力の上、送信してください。原則24時間以内に担当行政書士よりご連絡いたします。
+                </p>
+            </div>
+
+            <!-- フォーム -->
+            <form id="contact-form" class="space-y-6 bg-slate-50 p-6 sm:p-10 rounded-2xl border border-slate-200/60 shadow-sm">
+                
+                <!-- 相談カテゴリー -->
+                <div>
+                    <label class="block text-sm font-bold text-slate-800 mb-2">ご相談の種類 <span class="text-red-500 text-xs">必須</span></label>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <label class="flex items-center justify-center p-3 bg-white border border-slate-300 rounded-xl cursor-pointer hover:border-brand-gold transition-colors select-none">
+                            <input type="radio" name="form-category" value="visa" class="mr-2 text-brand-gold focus:ring-brand-gold" checked>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-700">外国人ビザ申請</span>
+                        </label>
+                        <label class="flex items-center justify-center p-3 bg-white border border-slate-300 rounded-xl cursor-pointer hover:border-brand-gold transition-colors select-none">
+                            <input type="radio" name="form-category" value="construct" class="mr-2 text-brand-gold focus:ring-brand-gold">
+                            <span class="text-xs sm:text-sm font-semibold text-slate-700">建設業許可</span>
+                        </label>
+                        <label class="flex items-center justify-center p-3 bg-white border border-slate-300 rounded-xl cursor-pointer hover:border-brand-gold transition-colors select-none">
+                            <input type="radio" name="form-category" value="startup" class="mr-2 text-brand-gold focus:ring-brand-gold">
+                            <span class="text-xs sm:text-sm font-semibold text-slate-700">会社設立代行</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- お名前 / 会社名 -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label for="form-name" class="block text-sm font-bold text-slate-800 mb-2">お名前 <span class="text-red-500 text-xs">必須</span></label>
+                        <input type="text" id="form-name" required placeholder="例：山田 太郎" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-brand-gold focus:border-brand-gold text-sm">
+                    </div>
+                    <div>
+                        <label for="form-company" class="block text-sm font-bold text-slate-800 mb-2">会社名（法人の場合のみ）</label>
+                        <input type="text" id="form-company" placeholder="例：株式会社ひかり建設" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-brand-gold focus:border-brand-gold text-sm">
+                    </div>
+                </div>
+
+                <!-- メールアドレス / 電話番号 -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label for="form-email" class="block text-sm font-bold text-slate-800 mb-2">メールアドレス <span class="text-red-500 text-xs">必須</span></label>
+                        <input type="email" id="form-email" required placeholder="例：info@example.com" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-brand-gold focus:border-brand-gold text-sm">
+                    </div>
+                    <div>
+                        <label for="form-phone" class="block text-sm font-bold text-slate-800 mb-2">電話番号 <span class="text-red-500 text-xs">必須</span></label>
+                        <input type="tel" id="form-phone" required placeholder="例：0312345678" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-brand-gold focus:border-brand-gold text-sm">
+                    </div>
+                </div>
+
+                <!-- 相談内容詳細 -->
+                <div>
+                    <label for="form-message" class="block text-sm font-bold text-slate-800 mb-2">ご相談内容の詳細 <span class="text-red-500 text-xs">必須</span></label>
+                    <textarea id="form-message" required rows="5" placeholder="ご状況や、いつまでに許可を取得したいかなどを簡単で結構ですのでご入力ください。例：「ITビザの要件に合致するか確認したい」「建設業許可を取りたいが実務経験期間の証明が心配」など" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-brand-gold focus:border-brand-gold text-sm"></textarea>
+                </div>
+
+                <!-- 個人情報保護への同意 -->
+                <div class="flex items-start">
+                    <input type="checkbox" id="form-privacy" required class="w-5 h-5 text-brand-gold rounded border-slate-300 focus:ring-brand-gold mt-0.5 mr-3">
+                    <label for="form-privacy" class="text-xs text-slate-500 leading-relaxed cursor-pointer select-none">
+                        当事務所の <span class="font-bold underline text-brand-navy">個人情報保護方針</span> に同意の上、送信します。ご送信いただいた内容は暗号化（SSL）され安全に処理されます。
+                    </label>
+                </div>
+
+                <!-- 送信ボタン -->
+                <div class="text-center pt-4">
+                    <button type="submit" class="w-full sm:w-auto px-12 py-4 bg-brand-navy hover:bg-slate-800 text-brand-gold font-bold rounded-xl shadow-lg transition-all text-base tracking-widest">
+                        <i class="fa-regular fa-paper-plane mr-2"></i>この内容で無料相談を送信する
+                    </button>
+                    <p class="text-[11px] text-slate-400 mt-2">
+                        ※お電話でのご相談もお受けしております。お急ぎの方は 03-1234-5678 まで直接お電話ください。
+                    </p>
+                </div>
+
+            </form>
+
+            <!-- 送信成功時のメッセージ表示用エリア (JS制御) -->
+            <div id="form-success-box" class="hidden bg-emerald-50 border border-emerald-300 text-emerald-800 rounded-2xl p-6 text-center mt-6">
+                <i class="fa-regular fa-circle-check text-4xl text-emerald-500 mb-3 block"></i>
+                <h3 class="text-lg font-bold">お問い合わせの送信が完了しました！</h3>
+                <p class="text-sm text-emerald-700 mt-1">ご入力いただいたメールアドレス宛に自動返信メールを送信しました。内容を確認し、担当行政書士より24時間以内に折り返しご連絡差し上げます。今しばらくお待ちください。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- アクセス・事務所概要 -->
+    <section class="py-16 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- 事務所概要 (左側) -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-brand-gold font-bold tracking-widest text-xs uppercase">OFFICE INFO</span>
+                        <h2 class="text-2xl font-bold text-brand-navy mt-1">事務所概要</h2>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl border border-slate-200/60 overflow-hidden shadow-sm">
+                        <table class="w-full text-sm">
+                            <tbody class="divide-y divide-slate-100">
+                                <tr>
+                                    <th class="p-4 bg-slate-50/50 text-left font-bold text-brand-navy w-1/3">事務所名</th>
+                                    <td class="p-4 text-slate-700">ひかり行政書士事務所</td>
+                                </tr>
+                                <tr>
+                                    <th class="p-4 bg-slate-50/50 text-left font-bold text-brand-navy">代表行政書士</th>
+                                    <td class="p-4 text-slate-700">鈴木 啓介</td>
+                                </tr>
+                                <tr>
+                                    <th class="p-4 bg-slate-50/50 text-left font-bold text-brand-navy">登録番号</th>
+                                    <td class="p-4 text-slate-700">東京都行政書士会 第1234567号</td>
+                                </tr>
+                                <tr>
+                                    <th class="p-4 bg-slate-50/50 text-left font-bold text-brand-navy">所在地</th>
+                                    <td class="p-4 text-slate-700">〒170-0013 東京都豊島区東池袋1丁目1-1 ひかりビル3階</td>
+                                </tr>
+                                <tr>
+                                    <th class="p-4 bg-slate-50/50 text-left font-bold text-brand-navy">営業時間</th>
+                                    <td class="p-4 text-slate-700">
+                                        平日 9:00〜18:00<br>
+                                        <span class="text-xs text-brand-gold font-bold">※事前にご予約いただければ、土日祝日・夜間21時まで相談可能。</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th class="p-4 bg-slate-50/50 text-left font-bold text-brand-navy">電話番号</th>
+                                    <td class="p-4 text-slate-700 font-bold">03-1234-5678</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Googleマップ (右側) -->
+                <div class="lg:col-span-7 space-y-4">
+                    <div>
+                        <span class="text-brand-gold font-bold tracking-widest text-xs uppercase">LOCATION</span>
+                        <h2 class="text-2xl font-bold text-brand-navy mt-1">アクセス情報</h2>
+                    </div>
+
+                    <!-- マップのプレースホルダー・レスポンシブコンテナ -->
+                    <div class="relative w-full h-80 sm:h-96 rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-200">
+                        <!-- 池袋周辺を模したダミーマップ(高品質な代替画像を使用するか、iframeを配置。ここでは一般的な豊島区の緯度経度の安全なiframeマップを使用) -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3238.9324021289134!2d139.71181827568582!3d35.72911227257121!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188d68f6add0d1%3A0x6bfb1b36e52002f2!2z5rGg6KKL6aeF!5e0!3m2!1sja!2sjp!4v1700000000000!5m2!1sja!2sjp" 
+                            class="absolute top-0 left-0 w-full h-full border-0" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <p class="text-xs text-slate-500">
+                        <i class="fa-solid fa-train text-brand-gold mr-1"></i>「池袋駅」東口より徒歩3分。お車でお越しのお客様は、ビル隣のコインパーキングをご利用ください。
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="bg-brand-navy text-white pt-12 pb-32 sm:pb-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-12">
+                
+                <!-- 事務所紹介 (左) -->
+                <div class="md:col-span-5 space-y-4">
+                    <span class="text-xl font-bold tracking-tight text-white flex items-center">
+                        <i class="fa-solid fa-scale-balanced text-brand-gold mr-2"></i>
+                        ひかり<span class="text-brand-gold">行政書士</span>事務所
+                    </span>
+                    <p class="text-xs text-slate-400 leading-relaxed max-w-sm">
+                        ひかり行政書士事務所は、ビザ申請、建設業許可、会社設立をコア事業として、都内近郊の経営者様や外国人雇用企業様を迅速・親身にサポートいたします。
+                    </p>
+                    <div class="text-xs text-slate-400 space-y-1">
+                        <p>〒170-0013 東京都豊島区東池袋1丁目1-1 ひかりビル3階</p>
+                        <p>お電話：03-1234-5678 （平日・土日祝 9:00〜21:00）</p>
+                    </div>
+                </div>
+
+                <!-- リンク (中央) -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="text-sm font-bold text-brand-gold tracking-wider uppercase border-l-2 border-brand-gold pl-2">サービス別お悩み解決</h4>
+                    <ul class="text-xs space-y-2 text-slate-400">
+                        <li><a href="#services" class="hover:text-brand-gold transition-colors">・外国人ビザの雇用、手続</a></li>
+                        <li><a href="#services" class="hover:text-brand-gold transition-colors">・建設業許可（新規・更新、決算届）</a></li>
+                        <li><a href="#services" class="hover:text-brand-gold transition-colors">・株式会社・合同会社の設立</a></li>
+                    </ul>
+                </div>
+
+                <!-- 信頼バッジ・SNS等 (右) -->
+                <div class="md:col-span-4 space-y-4">
+                    <h4 class="text-sm font-bold text-brand-gold tracking-wider uppercase border-l-2 border-brand-gold pl-2">セキュリティ・適法性</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        当事務所は行政書士倫理規程を遵守し、お客様の個人情報・機密情報を徹底した情報管理体制のもと、完全暗号化して扱っております。
+                    </p>
+                    <div class="flex space-x-3 text-slate-400">
+                        <span class="bg-slate-800 p-2 rounded-lg text-xs font-semibold border border-slate-700 text-brand-gold"><i class="fa-solid fa-user-shield mr-1"></i>個人情報保護宣言済</span>
+                        <span class="bg-slate-800 p-2 rounded-lg text-xs font-semibold border border-slate-700 text-brand-gold"><i class="fa-solid fa-scale-balanced mr-1"></i>東京都行政書士会会員</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- コピーライト -->
+            <div class="pt-6 border-t border-slate-800 text-center text-xs text-slate-500">
+                <p>&copy; 2026 Hikari Gyoseishoshi Office. All Rights Reserved. </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- スマホ追従型コンバージョンバー（スマートフォン表示時のみ画面下部に常時追従） -->
+    <div class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-slate-200/80 shadow-2xl p-3 grid grid-cols-3 gap-2 lg:hidden">
+        <a href="tel:0312345678" class="flex flex-col items-center justify-center bg-slate-100 hover:bg-slate-200 text-brand-navy rounded-xl py-2.5 transition-colors">
+            <i class="fa-solid fa-phone text-lg"></i>
+            <span class="text-[9px] font-bold mt-1">電話で相談</span>
+        </a>
+        <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center bg-brand-greenLINE hover:bg-opacity-95 text-white rounded-xl py-2.5 transition-colors">
+            <i class="fab fa-line text-xl"></i>
+            <span class="text-[9px] font-bold mt-1">LINE無料相談</span>
+        </a>
+        <a href="#contact" class="flex flex-col items-center justify-center bg-brand-gold hover:bg-opacity-95 text-brand-navy rounded-xl py-2.5 transition-colors">
+            <i class="fa-solid fa-envelope text-lg"></i>
+            <span class="text-[9px] font-bold mt-1">メール無料相談</span>
+        </a>
+    </div>
+
+    <!-- JavaScript Section -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            
+            // ==========================================
+            // 1. モバイルナビゲーションメニューの開閉制御
+            // ==========================================
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', function () {
+                    mobileMenu.classList.toggle('hidden');
+                    if (mobileMenu.classList.contains('hidden')) {
+                        menuIcon.className = 'fa-solid fa-bars text-2xl';
+                    } else {
+                        menuIcon.className = 'fa-solid fa-xmark text-2xl';
+                    }
+                });
+
+                // メニュー内リンククリック時に閉じる
+                const mobileLinks = mobileMenu.querySelectorAll('a');
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', function () {
+                        mobileMenu.classList.add('hidden');
+                        menuIcon.className = 'fa-solid fa-bars text-2xl';
+                    });
+                });
+            }
+
+            // ==========================================
+            // 2. お悩みチェックシート 動的ロジック
+            // ==========================================
+            const checklistItems = document.querySelectorAll('.checklist-item');
+            const checklistResult = document.getElementById('checklist-result');
+
+            function updateChecklistMessage() {
+                if (!checklistResult) return;
+                let checkedCount = 0;
+                checklistItems.forEach(item => {
+                    if (item.checked) checkedCount++;
+                });
+
+                if (checkedCount === 0) {
+                    checklistResult.innerHTML = `
+                        <p class="text-brand-navy font-bold text-sm sm:text-base">
+                            <i class="fa-solid fa-circle-question text-brand-gold mr-1.5"></i>
+                            「当てはまる悩みがない」という方でも安心してください。将来の手続きの相談も大歓迎です。
+                        </p>
+                    `;
+                } else if (checkedCount <= 2) {
+                    checklistResult.innerHTML = `
+                        <p class="text-brand-navy font-bold text-sm sm:text-base">
+                            <i class="fa-solid fa-lightbulb text-brand-gold mr-1.5"></i>
+                            現在、手続きの最初期段階でお悩みですね。今すぐ解決すれば、まだ十分ビジネスチャンスに間に合います！
+                        </p>
+                    `;
+                } else {
+                    checklistResult.innerHTML = `
+                        <p class="text-brand-navy font-bold text-sm sm:text-base">
+                            <i class="fa-solid fa-triangle-exclamation text-brand-gold mr-1.5"></i>
+                            お悩みが蓄積しており不許可のリスクが高い状況です。これ以上ご自身で悩まず、今すぐプロに手続きを丸投げしてください！
+                        </p>
+                    `;
+                }
+            }
+
+            checklistItems.forEach(item => {
+                item.addEventListener('change', updateChecklistMessage);
+            });
+            // 初期状態反映
+            updateChecklistMessage();
+
+            // ==========================================
+            // 3. 簡単料金シミュレーターの動的更新
+            // ==========================================
+            const simServiceRadios = document.querySelectorAll('.sim-service-radio');
+            const simOptionCbs = document.querySelectorAll('.sim-option-cb');
+            const simResultPrice = document.getElementById('sim-result-price');
+            const simResultPriceTax = document.getElementById('sim-result-price-tax');
+
+            // サービスごとの基本料金設定
+            const basePrices = {
+                visa: 100000,
+                construct: 120000,
+                startup: 60000
+            };
+
+            function updateSimulator() {
+                // 選択されているサービスの特定
+                let selectedService = 'visa';
+                simServiceRadios.forEach(radio => {
+                    if (radio.checked) {
+                        selectedService = radio.value;
+                        // 親要素の境界線スタイルの変更（トグル表示）
+                        radio.closest('label').classList.add('border-brand-gold', 'bg-brand-goldLight/20');
+                        radio.closest('label').classList.remove('border-slate-200');
+                    } else {
+                        radio.closest('label').classList.remove('border-brand-gold', 'bg-brand-goldLight/20');
+                        radio.closest('label').classList.add('border-slate-200');
+                    }
+                });
+
+                // オプションUIコンテナの切り替え
+                document.querySelectorAll('.sim-options-group').forEach(group => {
+                    if (group.id === `options-${selectedService}`) {
+                        group.classList.remove('hidden');
+                    } else {
+                        group.classList.add('hidden');
+                    }
+                });
+
+                // 料金計算
+                let total = basePrices[selectedService];
+
+                // 現在のアクティブなオプションエリア内のチェックボックスのみ加算
+                const activeGroup = document.getElementById(`options-${selectedService}`);
+                if (activeGroup) {
+                    const activeCheckboxes = activeGroup.querySelectorAll('.sim-option-cb');
+                    activeCheckboxes.forEach(cb => {
+                        if (cb.checked) {
+                            total += parseInt(cb.value, 10);
+                        }
+                    });
+                }
+
+                // 表示反映（3桁区切りフォーマット）
+                if (simResultPrice && simResultPriceTax) {
+                    simResultPrice.innerText = `¥${total.toLocaleString()}`;
+                    const taxAmount = Math.floor(total * 1.1);
+                    simResultPriceTax.innerText = `(税込 ¥${taxAmount.toLocaleString()}〜)`;
+                }
+            }
+
+            // イベントリスナー設定
+            simServiceRadios.forEach(radio => {
+                radio.addEventListener('change', updateSimulator);
+            });
+            simOptionCbs.forEach(cb => {
+                cb.addEventListener('change', updateSimulator);
+            });
+            // 初期状態計算
+            updateSimulator();
+
+            // ==========================================
+            // 4. アコーディオンFAQ 開閉ロジック
+            // ==========================================
+            const faqTriggers = document.querySelectorAll('.faq-trigger');
+
+            faqTriggers.forEach(trigger => {
+                trigger.addEventListener('click', function () {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    const parent = this.parentElement;
+
+                    // 他のアコーディオンを閉じる場合はここに記述 (今回は単独トグル)
+                    if (content.style.maxHeight) {
+                        content.style.maxHeight = null;
+                        icon.style.transform = 'rotate(0deg)';
+                        parent.classList.remove('border-brand-gold', 'bg-brand-goldLight/10');
+                    } else {
+                        content.style.maxHeight = content.scrollHeight + 'px';
+                        icon.style.transform = 'rotate(180deg)';
+                        parent.classList.add('border-brand-gold', 'bg-brand-goldLight/10');
+                    }
+                });
+            });
+
+            // ==========================================
+            // 5. 解決事例のカテゴリフィルタリング機能
+            // ==========================================
+            const filterBtns = document.querySelectorAll('.case-filter-btn');
+            const caseCards = document.querySelectorAll('.case-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    // アクティブボタンのスタイル切り替え
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-brand-navy', 'text-white', 'border-brand-gold');
+                        b.classList.add('bg-white', 'text-slate-700', 'border-slate-200');
+                    });
+                    this.classList.remove('bg-white', 'text-slate-700', 'border-slate-200');
+                    this.classList.add('bg-brand-navy', 'text-white', 'border-brand-gold');
+
+                    // フィルタリング処理
+                    const filterValue = this.getAttribute('data-filter');
+
+                    caseCards.forEach(card => {
+                        if (filterValue === 'all') {
+                            card.classList.remove('hidden');
+                        } else {
+                            const cardCategory = card.getAttribute('data-category');
+                            if (cardCategory === filterValue) {
+                                card.classList.remove('hidden');
+                            } else {
+                                card.classList.add('hidden');
+                            }
+                        }
+                    });
+                });
+            });
+
+            // ==========================================
+            // 6. お問い合わせフォーム送信ハンドラ (デモ動作)
+            // ==========================================
+            const contactForm = document.getElementById('contact-form');
+            const formSuccessBox = document.getElementById('form-success-box');
+
+            if (contactForm && formSuccessBox) {
+                contactForm.addEventListener('submit', function (e) {
+                    e.preventDefault(); // デフォルト動作抑止（非同期風）
+
+                    // 送信処理中のスタイル
+                    const submitBtn = contactForm.querySelector('button[type="submit"]');
+                    const originalBtnText = submitBtn.innerHTML;
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = `<i class="fa-solid fa-spinner animate-spin mr-2"></i>送信中...`;
+
+                    // 1.5秒後に成功メッセージを表示
+                    setTimeout(function () {
+                        contactForm.classList.add('hidden');
+                        formSuccessBox.classList.remove('hidden');
+                        
+                        // お問い合わせ完了へのスムーズスクロール
+                        formSuccessBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }, 1500);
+                });
+            }
+
+        });
+    </script>
+</body>
+</html>
